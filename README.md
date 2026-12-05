@@ -6,7 +6,7 @@
 
 - `index.md`: GitHub Pages 공개용 개인정보 처리방침
 - `PRIVACY_POLICY.md`: 원문 개인정보 처리방침
-- `delete-account/index.md`: 계정 및 데이터 삭제 요청 안내
+- `delete-account/index.md`: 데이터 삭제 안내(1.0.x 서버 정보 파기 안내 포함)
 
 GitHub Pages를 활성화하면 기본 공개 주소는 아래 형식이 됩니다.
 
@@ -14,7 +14,7 @@ GitHub Pages를 활성화하면 기본 공개 주소는 아래 형식이 됩니�
 https://younjungpark.github.io/bladderdiary-policy/
 ```
 
-계정 및 데이터 삭제 요청 안내 주소:
+데이터 삭제 안내 주소:
 
 ```text
 https://younjungpark.github.io/bladderdiary-policy/delete-account/
